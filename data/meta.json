@@ -1,9 +1,9 @@
 {
   "totalMatches": 102,
   "last10Matches": 10,
-  "newMatchesThisRun": 1,
-  "lastUpdated": "2026-12-06T08:48:01.662000+08:00",
-  "lastUpdatedDisplay": "2026-12-06 08:48 HKT",
+  "newMatchesThisRun": 0,
+  "lastUpdated": "2026-12-07T09:00:01.926176+08:00",
+  "lastUpdatedDisplay": "2026-12-07 09:00 HKT",
   "lastStatus": "已更新",
   "lastFetchCounts": {
     "league": 10,
@@ -11,7 +11,7 @@
     "playoff": 0
   },
   "version": "curl_cffi-accumulate",
-  "note": "已更新 · 歷史 102 場 · 近10 · 本輪新增 1",
+  "note": "已更新 · 歷史 102 場 · 近10 · 本輪新增 0",
   "recordAll": {
     "played": 102,
     "wins": 52,
