@@ -66,7 +66,7 @@
       "assistsPerGame": 0.5
     },
     {
-      "name": "noobmaster922",
+      "name": "zyamarco",
       "posCN": "中場",
       "games": 7,
       "goals": 2,
@@ -248,8 +248,8 @@
     ]
   },
   "totalMatches": 10,
-  "lastUpdated": "2026-12-08T14:21:51.198508+08:00",
-  "lastUpdatedDisplay": "2026-12-08 14:21 HKT",
+  "lastUpdated": "2026-12-09T12:00:42.537839+08:00",
+  "lastUpdatedDisplay": "2026-12-09 12:00 HKT",
   "lastStatus": "已更新",
   "lastFetchCounts": {
     "league": 10,
@@ -258,5 +258,5 @@
   },
   "version": "curl_cffi-accumulate",
   "eventMap": "1erkandogan/fc27-clubs-api match-events.md",
-  "source": "已更新 近10場 10場 (2026-12-08 14:21 HKT)"
+  "source": "已更新 近10場 10場 (2026-12-09 12:00 HKT)"
 }
