@@ -248,8 +248,8 @@
     ]
   },
   "totalMatches": 10,
-  "lastUpdated": "2026-12-13T15:52:57.741723+08:00",
-  "lastUpdatedDisplay": "2026-12-13 15:52 HKT",
+  "lastUpdated": "2026-12-14T16:30:02.452915+08:00",
+  "lastUpdatedDisplay": "2026-12-14 16:30 HKT",
   "lastStatus": "已更新",
   "lastFetchCounts": {
     "league": 10,
@@ -258,5 +258,5 @@
   },
   "version": "curl_cffi-accumulate",
   "eventMap": "1erkandogan/fc27-clubs-api match-events.md",
-  "source": "已更新 近10場 10場 (2026-12-13 15:52 HKT)"
+  "source": "已更新 近10場 10場 (2026-12-14 16:30 HKT)"
 }
