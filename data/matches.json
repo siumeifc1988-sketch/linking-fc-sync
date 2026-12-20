@@ -3,7 +3,7 @@
     "matchId": "234180022210148",
     "timestamp": 1796481002,
     "timeAgo": {
-      "number": 14,
+      "number": 15,
       "unit": "days"
     },
     "clubs": {
@@ -483,7 +483,7 @@
     "matchId": "208248501890130",
     "timestamp": 1795363183,
     "timeAgo": {
-      "number": 27,
+      "number": 28,
       "unit": "days"
     },
     "clubs": {
@@ -1168,7 +1168,7 @@
     "matchId": "208042952790445",
     "timestamp": 1795362002,
     "timeAgo": {
-      "number": 27,
+      "number": 28,
       "unit": "days"
     },
     "clubs": {
@@ -1894,7 +1894,7 @@
     "matchId": "208262322680357",
     "timestamp": 1795360692,
     "timeAgo": {
-      "number": 27,
+      "number": 28,
       "unit": "days"
     },
     "clubs": {
@@ -2497,7 +2497,7 @@
     "matchId": "208314217740052",
     "timestamp": 1795359692,
     "timeAgo": {
-      "number": 27,
+      "number": 28,
       "unit": "days"
     },
     "clubs": {
@@ -3346,7 +3346,7 @@
     "matchId": "208172478130305",
     "timestamp": 1795359393,
     "timeAgo": {
-      "number": 27,
+      "number": 28,
       "unit": "days"
     },
     "clubs": {
@@ -4154,7 +4154,7 @@
     "matchId": "208144459530214",
     "timestamp": 1795358174,
     "timeAgo": {
-      "number": 27,
+      "number": 28,
       "unit": "days"
     },
     "clubs": {
@@ -4223,20 +4223,20 @@
           "name": "AAAAfccc",
           "clubId": 1302472,
           "regionId": 4281153,
-          "teamId": 1745,
+          "teamId": 11,
           "customKit": {
-            "stadName": "3 阶球场",
-            "kitId": "14295041",
+            "stadName": "安菲尔德球场",
+            "kitId": "90115",
             "seasonalTeamId": "131397",
             "seasonalKitId": "1076404224",
-            "selectedKitType": "1",
-            "customKitId": "7666",
-            "kitColor1": "14935011",
-            "kitColor2": "22436",
-            "kitColor3": "22436",
+            "selectedKitType": "0",
+            "customKitId": "7544",
+            "kitColor1": "8656677",
+            "kitColor2": "592653",
+            "kitColor3": "15921906",
             "kitColor4": "592653",
-            "customAwayKitId": "7607",
-            "kitAColor1": "592653",
+            "customAwayKitId": "7663",
+            "kitAColor1": "15921906",
             "kitAColor2": "15166736",
             "kitAColor3": "15921906",
             "kitAColor4": "15921906",
@@ -4245,10 +4245,10 @@
             "kitThrdColor2": "2510903",
             "kitThrdColor3": "592653",
             "kitThrdColor4": "5775459",
-            "dCustomKit": "0",
+            "dCustomKit": "1",
             "customKeeperKitId": "5034",
             "crestColor": "1987272",
-            "crestAssetId": "99160427"
+            "crestAssetId": "99090404"
           }
         }
       }
