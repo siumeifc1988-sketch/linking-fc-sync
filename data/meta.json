@@ -1,9 +1,9 @@
 {
-  "totalMatches": 102,
+  "totalMatches": 104,
   "last10Matches": 10,
-  "newMatchesThisRun": 0,
-  "lastUpdated": "2027-01-01T08:00:11.453107+08:00",
-  "lastUpdatedDisplay": "2027-01-01 08:00 HKT",
+  "newMatchesThisRun": 2,
+  "lastUpdated": "2027-01-02T08:29:25.597029+08:00",
+  "lastUpdatedDisplay": "2027-01-02 08:29 HKT",
   "lastStatus": "已更新",
   "lastFetchCounts": {
     "league": 10,
@@ -11,47 +11,47 @@
     "playoff": 0
   },
   "version": "curl_cffi-accumulate",
-  "note": "已更新 · 歷史 102 場 · 近10 · 本輪新增 0",
+  "note": "已更新 · 歷史 104 場 · 近10 · 本輪新增 2",
   "recordAll": {
-    "played": 102,
-    "wins": 52,
+    "played": 104,
+    "wins": 53,
     "draws": 10,
-    "losses": 40,
-    "goalsFor": 247,
-    "goalsAgainst": 198,
-    "goalDiff": 49,
+    "losses": 41,
+    "goalsFor": 249,
+    "goalsAgainst": 201,
+    "goalDiff": 48,
     "form": [
       "L",
+      "W",
+      "L",
       "L",
       "L",
       "L",
       "W",
       "L",
       "L",
-      "L",
-      "W",
-      "W"
+      "L"
     ]
   },
   "recordLast10": {
     "played": 10,
-    "wins": 3,
+    "wins": 2,
     "draws": 0,
-    "losses": 7,
-    "goalsFor": 20,
-    "goalsAgainst": 31,
-    "goalDiff": -11,
+    "losses": 8,
+    "goalsFor": 14,
+    "goalsAgainst": 33,
+    "goalDiff": -19,
     "form": [
       "L",
+      "W",
+      "L",
       "L",
       "L",
       "L",
       "W",
       "L",
       "L",
-      "L",
-      "W",
-      "W"
+      "L"
     ]
   }
 }
